@@ -1578,6 +1578,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MCU_Espressif:ESP32-PICO-D4"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3228,16 +3383,28 @@
 		)
 	)
 	(junction
-		(at 30.48 27.94)
+		(at 30.48 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ae51f086-7734-4abe-aa5d-8cfa755419bc")
+		(uuid "34b70697-583e-416a-9594-59113b8821ad")
 	)
 	(junction
 		(at 44.45 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "feeb65e3-9a20-4c75-a607-e9a11e950e21")
+		(uuid "3b6c374f-b2eb-4a12-b171-f267bfcb8ef1")
+	)
+	(junction
+		(at 30.48 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4bbe49c3-ec1a-4f14-abd7-2930f88c1207")
+	)
+	(junction
+		(at 30.48 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7495a9d-f840-4b78-81d3-7ecc30e08697")
 	)
 	(wire
 		(pts
@@ -3247,7 +3414,17 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "055d6f27-d03c-4642-ad22-4a6f07033351")
+		(uuid "0ceeeec5-c95f-47d5-b5c8-9edc6bbbbf0e")
+	)
+	(wire
+		(pts
+			(xy 16.51 39.37) (xy 16.51 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d07fd73-e8e9-45ca-8372-899b981ccecd")
 	)
 	(wire
 		(pts
@@ -3261,17 +3438,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 27.94) (xy 36.83 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d4a1dee-afbd-4019-8ede-310671bc1492")
-	)
-	(wire
-		(pts
-			(xy 26.67 49.53) (xy 44.45 49.53)
+			(xy 16.51 58.42) (xy 44.45 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3281,47 +3448,137 @@
 	)
 	(wire
 		(pts
+			(xy 16.51 46.99) (xy 16.51 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3433c524-2516-427e-8600-fa45bea18935")
+	)
+	(wire
+		(pts
+			(xy 21.59 24.13) (xy 30.48 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ce33808-cae7-4057-92a1-bf1cd3de346b")
+	)
+	(wire
+		(pts
 			(xy 30.48 30.48) (xy 36.83 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3ebf2a3c-e07e-4fd1-b8f9-d3d70829e214")
+		(uuid "69bf6183-aba4-4522-b212-218c1d378481")
 	)
 	(wire
 		(pts
-			(xy 44.45 49.53) (xy 44.45 36.83)
+			(xy 21.59 36.83) (xy 44.45 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "730176d2-8a7a-40e1-81af-8ee14d5b8961")
+		(uuid "74bf5b30-63ff-4e59-886d-03c964d647b0")
 	)
 	(wire
 		(pts
-			(xy 66.04 36.83) (xy 44.45 36.83)
+			(xy 44.45 36.83) (xy 66.04 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c6bd0ed5-e3db-4d8f-8d2e-a575d6820327")
+		(uuid "7d7dbdb3-efc1-4a85-827c-57b31a4b91b1")
 	)
 	(wire
 		(pts
-			(xy 30.48 26.67) (xy 30.48 27.94)
+			(xy 21.59 31.75) (xy 21.59 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fdea2f33-59cf-452e-b073-0b9bbd057443")
+		(uuid "8cdc7edb-2634-41af-9023-6afefe6bd177")
+	)
+	(wire
+		(pts
+			(xy 30.48 27.94) (xy 36.83 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9060c225-e986-4cd1-a944-34eb7815d3b5")
+	)
+	(wire
+		(pts
+			(xy 16.51 21.59) (xy 30.48 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a63676e9-1e75-4065-b90f-685dbc169825")
+	)
+	(wire
+		(pts
+			(xy 30.48 21.59) (xy 30.48 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b19eb94e-dc21-44e1-8600-852121fa8a78")
+	)
+	(wire
+		(pts
+			(xy 44.45 36.83) (xy 44.45 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb797e8e-2f76-40cf-97ea-9abb8a735843")
+	)
+	(wire
+		(pts
+			(xy 30.48 24.13) (xy 30.48 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf820b64-6b95-435d-a07b-6507a971e97d")
+	)
+	(wire
+		(pts
+			(xy 30.48 20.32) (xy 30.48 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e711ea75-f57b-471c-ab8f-88b86b5332c3")
+	)
+	(label "BAT_ADC"
+		(at 16.51 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "71dda3d0-199c-48dd-bfe9-23d754b25da2")
 	)
 	(symbol
 		(lib_id "MCU_Espressif:ESP32-PICO-D4")
-		(at 133.35 72.39 0)
+		(at 96.52 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3332,7 +3589,7 @@
 		(fields_autoplaced yes)
 		(uuid "6699d2e7-8b37-4961-ad6e-81229fb5e92d")
 		(property "Reference" "U1"
-			(at 135.4933 113.03 0)
+			(at 98.6633 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3343,7 +3600,7 @@
 			)
 		)
 		(property "Value" "ESP32-PICO-D4"
-			(at 135.4933 115.57 0)
+			(at 98.6633 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3354,7 +3611,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm"
-			(at 165.1 111.76 0)
+			(at 128.27 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3365,7 +3622,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-pico_series_datasheet_en.pdf"
-			(at 133.35 72.39 0)
+			(at 96.52 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3376,7 +3633,7 @@
 			)
 		)
 		(property "Description" "RF Module, ESP32 SoC, 4MB In-Package flash, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.0-3.6V, external antenna, QFN-48"
-			(at 133.35 72.39 0)
+			(at 96.52 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3544,7 +3801,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Resistor_AKL:R_Generic")
-		(at 26.67 45.72 0)
+		(at 16.51 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3555,7 +3812,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c9c88f8-5928-4246-8d62-c3ea53eb75b5")
 		(property "Reference" "R2"
-			(at 29.21 44.4499 0)
+			(at 19.05 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3566,7 +3823,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 29.21 46.9899 0)
+			(at 19.05 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3577,7 +3834,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 24.892 45.72 90)
+			(at 14.732 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3588,7 +3845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 45.72 0)
+			(at 16.51 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3599,7 +3856,7 @@
 			)
 		)
 		(property "Description" "Resistor, Generic European Symbol, Alternate KiCad Library"
-			(at 26.67 45.72 0)
+			(at 16.51 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3625,8 +3882,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_Resistor_AKL:R_Generic")
-		(at 26.67 34.29 0)
+		(lib_id "Device:C")
+		(at 21.59 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3635,9 +3892,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a3b49681-f826-4597-bd75-914f01d71d64")
-		(property "Reference" "R1"
-			(at 29.21 33.0199 0)
+		(uuid "9e76b06a-724a-4e5b-9106-ca84aea48c68")
+		(property "Reference" "C1"
+			(at 25.4 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3647,8 +3904,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 29.21 35.5599 0)
+		(property "Value" "C"
+			(at 25.4 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3659,7 +3916,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 24.892 34.29 90)
+			(at 22.5552 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3670,7 +3927,89 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 34.29 0)
+			(at 21.59 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 21.59 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "aab64cf8-200e-4022-aded-efecf07fc737")
+		)
+		(pin "1"
+			(uuid "34cd3327-4738-403b-ab13-8ca14bd254b8")
+		)
+		(instances
+			(project "test_pcb"
+				(path "/9d994c7c-a72d-4b8b-a216-9b32abe7ed9b"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Resistor_AKL:R_Generic")
+		(at 16.51 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3b49681-f826-4597-bd75-914f01d71d64")
+		(property "Reference" "R1"
+			(at 19.05 41.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 19.05 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 14.732 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3681,7 +4020,7 @@
 			)
 		)
 		(property "Description" "Resistor, Generic European Symbol, Alternate KiCad Library"
-			(at 26.67 34.29 0)
+			(at 16.51 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3708,7 +4047,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 30.48 26.67 0)
+		(at 30.48 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3719,7 +4058,7 @@
 		(fields_autoplaced yes)
 		(uuid "a540dbcc-7b0b-4af3-80d5-96ee4c7076df")
 		(property "Reference" "#PWR01"
-			(at 30.48 30.48 0)
+			(at 30.48 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3730,7 +4069,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 30.48 21.59 0)
+			(at 30.48 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3740,7 +4079,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 26.67 0)
+			(at 30.48 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3751,7 +4090,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 26.67 0)
+			(at 30.48 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3762,7 +4101,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 30.48 26.67 0)
+			(at 30.48 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3786,7 +4125,7 @@
 	)
 	(symbol
 		(lib_id "Audio:ES8388")
-		(at 80.01 60.96 0)
+		(at 157.48 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3797,7 +4136,7 @@
 		(fields_autoplaced yes)
 		(uuid "a93bc375-9740-4998-8f38-33d02d8cdcfe")
 		(property "Reference" "U2"
-			(at 84.6933 35.56 0)
+			(at 162.1633 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3808,7 +4147,7 @@
 			)
 		)
 		(property "Value" "ES8388"
-			(at 84.6933 38.1 0)
+			(at 162.1633 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3819,7 +4158,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_4x4mm_P0.45mm_EP2.6x2.6mm"
-			(at 80.01 93.98 0)
+			(at 157.48 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3830,7 +4169,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.everest-semi.com/pdf/ES8388%20DS.pdf"
-			(at 80.01 91.44 0)
+			(at 157.48 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3841,7 +4180,7 @@
 			)
 		)
 		(property "Description" "Low Power Stereo Audio CODEC With Headphone Amplifier, 24-bit, 8kHz - 96kHz ADC / DAC sampling frequency, 1.8V - 3.3V supply, WQFN-28"
-			(at 80.01 89.154 0)
+			(at 157.48 71.374 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
